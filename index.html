@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Interactive Portfolio</title>
+    <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loading">
+        <div class="loading-text">PRESS ANY BUTTON</div>
+    </div>
+    
+    <a-scene>
+        <a-entity id="camera-rig" position="0 1.6 0">
+            <a-camera id="camera" position="0 2.8 1" rotation="-15 0 0" look-controls="enabled: false" wasd-controls="enabled: false">
+                <a-cursor color="#ff1744"></a-cursor>
+            </a-camera>
+        </a-entity>
+        
+        <a-light type="ambient" color="#444" intensity="0.5"></a-light>
+        <a-light type="directional" position="2 4 2" intensity="0.8" color="#fff"></a-light>
+        <a-light type="point" position="-2 2 2" intensity="0.5" color="#1e88e5"></a-light>
+        <a-light type="point" position="2 2 -2" intensity="0.5" color="#ff1744"></a-light>
+        
+        <a-sky src="./model/background.jpg" rotation="0 0 0"></a-sky>
+        
+        <a-entity id="character" gltf-model="url(./model/scene.gltf)" position="0 0 0" scale="0.01 0.01 0.01"></a-entity>
+        
+        <a-cylinder position="0 -0.1 0" radius="3" height="0.2" color="#0f0f1e" 
+        metalness="0.8" roughness="0.2">
+    </a-cylinder>
+    
+    <a-torus position="0 0 0" radius="2.5" radius-tubular="0.05" color="#ff1744"
+    material="emissive: #ff1744; emissiveIntensity: 1" rotation="90 0 0"></a-torus>
+</a-scene>
+<div id="ui-overlay">
+    <div class="logo">PORTFOLIO</div>
+    <div class="profile-name">Sajag Kamthan</div>
+    <div class="top-nav">
+        <div class="nav-item active" data-menu="profile" data-camera="0 2.2 1" data-rotation="-30 0 0">PROFILE</div>
+        <div class="nav-item" data-menu="skills" data-camera="1.5 3 1" data-rotation="0 30 0">SKILLS</div>
+        <div class="nav-item" data-menu="projects" data-camera="1.5 1 1.5" data-rotation="0 -30 0">PROJECTS</div>
+        <div class="nav-item" data-menu="achievements" data-camera="1.2 2.2 0.5" data-rotation="0 -60 0">ACHIEVEMENTS</div>
+        <div class="nav-item" data-menu="contact" data-camera="0 1.2 4" data-rotation="0 0 0">CONTACT</div>
+    </div>
+    
+    <div class="side-menu active" id="menu-profile">
+        <div class="menu-title">About Me</div>
+        <div class="menu-option">Introduction</div>
+        <div class="menu-option">Experience</div>
+        <div class="menu-option">Education</div>
+        <div class="menu-option">Interests</div>
+    </div>
+    
+    <div class="side-menu" id="menu-skills">
+        <div class="menu-title">Technical Skills</div>
+        <div class="menu-option">Frontend Development</div>
+        <div class="menu-option">Backend Development</div>
+        <div class="menu-option">3D Graphics</div>
+        <div class="menu-option">Tools & Frameworks</div>
+    </div>
+    
+    <div class="side-menu" id="menu-projects">
+        <div class="menu-title">My Projects</div>
+        <div class="menu-option">Project Alpha</div>
+        <div class="menu-option">Project Beta</div>
+        <div class="menu-option">Project Gamma</div>
+        <div class="menu-option">View All</div>
+    </div>
+    
+    <div class="side-menu" id="menu-achievements">
+        <div class="menu-title">Achievements</div>
+        <div class="menu-option">Awards</div>
+        <div class="menu-option">Certifications</div>
+        <div class="menu-option">Competitions</div>
+        <div class="menu-option">Publications</div>
+    </div>
+    
+    <div class="side-menu" id="menu-contact">
+        <div class="menu-title">Get In Touch</div>
+        <div class="menu-option">Email</div>
+        <div class="menu-option">LinkedIn</div>
+        <div class="menu-option">GitHub</div>
+        <div class="menu-option">Resume</div>
+    </div>
+    
+    <div class="content-panel active" id="content-profile">
+        <h2>ABOUT ME</h2>
+        <p>I'm a passionate developer specializing in web technologies and 3D graphics. I create immersive digital experiences that blend creativity with cutting-edge technology.</p>
+        <p>With expertise in full-stack development and a keen eye for design, I bring ideas to life through code.</p>
+        <div>
+            <span class="skill-tag">Web Dev</span>
+            <span class="skill-tag">3D Graphics</span>
+            <span class="skill-tag">UI/UX</span>
+        </div>
+    </div>
+    
+    <div class="content-panel" id="content-skills">
+        <h2>SKILLS</h2>
+        <p><strong>Frontend:</strong> HTML, CSS, JavaScript, React, Three.js, A-Frame</p>
+        <p><strong>Backend:</strong> Node.js, Python, Databases</p>
+        <p><strong>3D:</strong> Three.js, A-Frame, WebGL, Blender</p>
+        <p><strong>Tools:</strong> Git, VS Code, Figma</p>
+    </div>
+    
+    <div class="content-panel" id="content-projects">
+        <h2>PROJECTS</h2>
+        <ul>
+            <li><strong>Interactive 3D Portfolio</strong> - This website!</li>
+            <li><strong>VR Experience Platform</strong> - Immersive web experiences</li>
+            <li><strong>Real-time Collaboration Tool</strong> - Team productivity app</li>
+            <li><strong>E-commerce Platform</strong> - Full-stack solution</li>
+        </ul>
+    </div>
+    
+    <div class="content-panel" id="content-achievements">
+        <h2>ACHIEVEMENTS</h2>
+        <ul>
+            <li>🏆 National Hackathon Qualifier</li>
+            <li>🎓 Certified Web Developer</li>
+            <li>💻 100+ Open Source Contributions</li>
+            <li>🌟 50+ Freelanced Projects</li>
+        </ul>
+    </div>
+    
+    <div class="content-panel" id="content-contact">
+        <h2>CONTACT</h2>
+        <p>Let's build something amazing together!</p>
+        <p><strong>Email:</strong> sajag1403@gmail@gmail.com</p>
+        <p><strong>Location:</strong> Your City, Country</p>
+        <p><strong>Available for:</strong> Freelance, Full-time, Collaboration</p>
+    </div>
+    
+    <div class="bottom-info">
+        <div class="controls-hint">
+            Navigate with top menu
+        </div>
+        <div class="social-links">
+            <a href="https://github.com/SajagIN" target="_blank" class="social-link">GitHub</a>
+            <a href="https://linkedin.com/in/Sajag_in" target="_blank" class="social-link">LinkedIn</a>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

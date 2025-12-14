@@ -1,0 +1,11 @@
+Model Information:
+* title:	Dio Wry Pose
+* source:	https://sketchfab.com/3d-models/dio-wry-pose-5dab629697204550af955b9994507923
+* author:	38badwolf (https://sketchfab.com/38badwolf)
+
+Model License:
+* license type:	CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
+* requirements:	Author must be credited. No commercial use.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Dio Wry Pose" (https://sketchfab.com/3d-models/dio-wry-pose-5dab629697204550af955b9994507923) by 38badwolf (https://sketchfab.com/38badwolf) licensed under CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
