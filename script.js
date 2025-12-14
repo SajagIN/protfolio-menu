@@ -1,3 +1,4 @@
+window.AFRAME_INSPECTOR_CONFIG = { enabled: false };
 setTimeout(() => {
     document.getElementById('loading').classList.add('hidden');
 }, 2000);

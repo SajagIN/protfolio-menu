@@ -15,18 +15,18 @@
     <a-scene>
         <a-entity id="camera-rig" position="0 2 0">
             <a-camera id="camera" position="0 2.2 1" rotation="-30 0 0" look-controls="enabled: false" wasd-controls="enabled: false">
-                <a-cursor color="#ff1744"></a-cursor>
+                <a-cursor color="#ff1744" visible="false" raycaster="objects: .clickable;"></a-cursor>
             </a-camera>
         </a-entity>
         
         <a-light type="ambient" color="#444" intensity="0.5"></a-light>
-        <a-light type="directional" position="2 4 2" intensity="0.8" color="#fff"></a-light>
-        <a-light type="point" position="-2 2 2" intensity="0.5" color="#1e88e5"></a-light>
-        <a-light type="point" position="2 2 -2" intensity="0.5" color="#ff1744"></a-light>
+        <a-light type="directional" position="-0.255 -2.587 -3.735" intensity="0.8" color="#fff"></a-light>
+        <a-light type="point" position="0.038 0.038 0.038" intensity="0.5" color="#1e88e5"></a-light>
+        <a-light type="point" position="0 5 5" intensity="0.5" color="#ff1744"></a-light>
         
         <a-sky src="./model/background.jpg" rotation="0 0 0"></a-sky>
         
-        <a-entity id="character" gltf-model="url(./model/scene.gltf)" position="0 0 0" scale="0.025 0.025 0.025" material="side: double; alphaTest: 0.5"></a-entity>
+        <a-entity id="character" gltf-model="url(./model/scene.gltf)" position="0 0 0" scale="0.025 0.025 0.025" material="shader:phong; reflectivity: 0.9; shininess: 30; side: double; alphaTest: 0.5"></a-entity>
 </a-scene>
 <div id="ui-overlay">
     <div class="logo">PORTFOLIO</div>
@@ -51,15 +51,15 @@
         <div class="menu-title">Technical Skills</div>
         <div class="menu-option">Frontend Development</div>
         <div class="menu-option">Backend Development</div>
-        <div class="menu-option">3D Graphics</div>
+        <div class="menu-option">DevOps</div>
         <div class="menu-option">Tools & Frameworks</div>
     </div>
     
     <div class="side-menu" id="menu-projects">
         <div class="menu-title">My Projects</div>
-        <div class="menu-option">Project Alpha</div>
-        <div class="menu-option">Project Beta</div>
-        <div class="menu-option">Project Gamma</div>
+        <div class="menu-option">Vidminal</div>
+        <div class="menu-option">NPM Market</div>
+        <div class="menu-option">Compapet - Desk Pet Companion</div>
         <div class="menu-option">View All</div>
     </div>
     
@@ -81,18 +81,18 @@
     
     <div class="content-panel active" id="content-profile">
         <h2>ABOUT ME</h2>
-        <p>I'm a passionate developer specializing in web technologies and 3D graphics. I create immersive digital experiences that blend creativity with cutting-edge technology.</p>
-        <p>With expertise in full-stack development and a keen eye for design, I bring ideas to life through code.</p>
+        <p>I'm a passionate developer specializing in web technologies.</p>
+        <p>I'm a full stack developer and Constantly exploring new skills from web and app development to machine learning and game creation.</p>
         <div>
             <span class="skill-tag">Web Dev</span>
-            <span class="skill-tag">3D Graphics</span>
+            <span class="skill-tag">App Dev</span>
             <span class="skill-tag">UI/UX</span>
         </div>
     </div>
     
     <div class="content-panel" id="content-skills">
         <h2>SKILLS</h2>
-        <p><strong>Frontend:</strong> HTML, CSS, JavaScript, React, Three.js, A-Frame</p>
+        <p><strong>Frontend:</strong> HTML, CSS, JavaScript, React, TailwindCSS, Three.js</p>
         <p><strong>Backend:</strong> Node.js, Python, Databases</p>
         <p><strong>3D:</strong> Three.js, A-Frame, WebGL, Blender</p>
         <p><strong>Tools:</strong> Git, VS Code, Figma</p>
@@ -102,9 +102,9 @@
         <h2>PROJECTS</h2>
         <ul>
             <li><strong>Interactive 3D Portfolio</strong> - This website!</li>
+            <li><strong>ShowCase</strong> - A modern dev project viewer: GitHub API-powered</li>
             <li><strong>VR Experience Platform</strong> - Immersive web experiences</li>
-            <li><strong>Real-time Collaboration Tool</strong> - Team productivity app</li>
-            <li><strong>E-commerce Platform</strong> - Full-stack solution</li>
+            <li><strong>ElphaBot</strong> - A DiscordBot in 1000+ servers</li>
         </ul>
     </div>
     
@@ -114,7 +114,7 @@
             <li>🏆 National Hackathon Qualifier</li>
             <li>🎓 Certified Web Developer</li>
             <li>💻 100+ Open Source Contributions</li>
-            <li>🌟 50+ Freelanced Projects</li>
+            <li>🌟 20+ Freelanced Projects</li>
         </ul>
     </div>
     

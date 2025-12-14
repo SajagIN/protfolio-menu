@@ -4,7 +4,7 @@ body {
     margin: 0;
     overflow: hidden;
     font-family: 'Rajdhani', sans-serif;
-    background: #000;
+    background: #08081A; /* Very Dark Indigo (Starry Background) */
 }
 
 #ui-overlay {
@@ -29,7 +29,7 @@ body {
 }
 
 .nav-item {
-    color: #666;
+    color: #DDDDDD; /* Light Silver/Grey (Replaces previous inactive/light grey) */
     font-size: 20px;
     font-weight: 600;
     cursor: pointer;
@@ -41,14 +41,14 @@ body {
 }
 
 .nav-item:hover {
-    color: #fff;
-    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    color: #FFC700; /* Vibrant Gold (Replaces #fff) */
+    text-shadow: 0 0 10px rgba(255, 199, 0, 0.5); /* Updated to Gold RGB */
 }
 
 .nav-item.active {
-    color: #ff1744;
-    border-bottom: 3px solid #ff1744;
-    text-shadow: 0 0 20px rgba(255, 23, 68, 0.8);
+    color: #FFC700; /* Vibrant Gold (Replaces previous active color) */
+    border-bottom: 3px solid #FFC700;
+    text-shadow: 0 0 20px rgba(255, 199, 0, 0.8); /* Updated to Gold RGB */
 }
 
 /* Side Menu */
@@ -67,7 +67,7 @@ body {
 }
 
 .menu-title {
-    color: #ff1744;
+    color: #FFC700; /* Vibrant Gold (Replaces previous active color) */
     font-size: 24px;
     font-weight: 700;
     margin-bottom: 20px;
@@ -76,7 +76,7 @@ body {
 }
 
 .menu-option {
-    color: #999;
+    color: #DDDDDD; /* Light Silver/Grey (Replaces previous inactive/light grey) */
     font-size: 18px;
     font-weight: 500;
     margin: 15px 0;
@@ -87,10 +87,10 @@ body {
 }
 
 .menu-option:hover {
-    color: #fff;
-    border-left: 3px solid #ff1744;
+    color: #FFC700; /* Vibrant Gold (Replaces #fff) */
+    border-left: 3px solid #FFC700; /* Vibrant Gold (Replaces previous active color) */
     padding-left: 30px;
-    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+    text-shadow: 0 0 10px rgba(255, 199, 0, 0.3); /* Updated to Gold RGB */
 }
 
 /* Bottom Info */
@@ -106,7 +106,7 @@ body {
 }
 
 .controls-hint {
-    color: #666;
+    color: #DDDDDD; /* Light Silver/Grey (Replaces previous inactive/light grey) */
     font-size: 14px;
 }
 
@@ -116,21 +116,21 @@ body {
 }
 
 .social-link {
-    color: #999;
+    color: #DDDDDD; /* Light Silver/Grey (Replaces previous inactive/light grey) */
     text-decoration: none;
     font-size: 16px;
     font-weight: 600;
     padding: 10px 20px;
-    border: 2px solid #444;
+    border: 2px solid #333; /* Kept dark border */
     transition: all 0.3s;
     text-transform: uppercase;
     letter-spacing: 1px;
 }
 
 .social-link:hover {
-    color: #ff1744;
-    border-color: #ff1744;
-    box-shadow: 0 0 20px rgba(255, 23, 68, 0.5);
+    color: #7D0000; /* Deep Bloody Red (Replaces previous active color) */
+    border-color: #7D0000;
+    box-shadow: 0 0 20px rgba(125, 0, 0, 0.5); /* Updated to Deep Red RGB */
 }
 
 /* Logo */
@@ -138,11 +138,11 @@ body {
     position: absolute;
     top: 30px;
     left: 50px;
-    color: #ff1744;
+    color: #FFC700; /* Vibrant Gold (Replaces previous active color) */
     font-size: 32px;
     font-weight: 700;
     letter-spacing: 4px;
-    text-shadow: 0 0 20px rgba(255, 23, 68, 0.8);
+    text-shadow: 0 0 20px rgba(255, 199, 0, 0.8); /* Updated to Gold RGB */
     pointer-events: none;
 }
 
@@ -151,7 +151,7 @@ body {
     position: absolute;
     top: 30px;
     right: 50px;
-    color: #fff;
+    color: #DDDDDD; /* Light Silver/Grey (Replaces #fff) */
     font-size: 20px;
     font-weight: 600;
     pointer-events: none;
@@ -164,7 +164,7 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-    background: #000;
+    background: #08081A; /* Very Dark Indigo (Starry Background) */
     display: flex;
     justify-content: center;
     align-items: center;
@@ -178,7 +178,7 @@ body {
 }
 
 .loading-text {
-    color: #ff1744;
+    color: #7D0000; /* Deep Bloody Red (Replaces previous active color) */
     font-size: 36px;
     font-weight: 700;
     letter-spacing: 4px;
@@ -197,14 +197,14 @@ body {
     top: 50%;
     transform: translateY(-50%);
     max-width: 400px;
-    color: #fff;
+    color: #DDDDDD; /* Light Silver/Grey (Replaces #fff) */
     opacity: 0;
     transition: opacity 0.5s;
     pointer-events: all;
-    background: rgba(0, 0, 0, 0.7);
+    background: rgba(8, 8, 26, 0.7); /* Translucent Very Dark Indigo background */
     padding: 30px;
     border: 2px solid #333;
-    border-left: 4px solid #ff1744;
+    border-left: 4px solid #FFC700; /* Vibrant Gold (Replaces previous active color) */
 }
 
 .content-panel.active {
@@ -212,20 +212,20 @@ body {
 }
 
 .content-panel h2 {
-    color: #ff1744;
+    color: #FFC700; /* Vibrant Gold (Replaces previous active color) */
     margin-top: 0;
     font-size: 28px;
     letter-spacing: 2px;
 }
 
 .content-panel p {
-    color: #ccc;
+    color: #DDDDDD; /* Light Silver/Grey (Replaces #ccc) */
     line-height: 1.8;
     font-size: 16px;
 }
 
 .content-panel ul {
-    color: #ccc;
+    color: #DDDDDD; /* Light Silver/Grey (Replaces #ccc) */
     line-height: 2;
 }
 
@@ -233,9 +233,9 @@ body {
     display: inline-block;
     padding: 5px 15px;
     margin: 5px;
-    background: rgba(255, 23, 68, 0.2);
-    border: 1px solid #ff1744;
-    color: #ff1744;
+    background: rgba(255, 199, 0, 0.2); /* Vibrant Gold transparent fill */
+    border: 1px solid #FFC700; /* Vibrant Gold (Replaces previous active color) */
+    color: #FFC700; /* Vibrant Gold (Replaces previous active color) */
     font-size: 14px;
     font-weight: 600;
 }
