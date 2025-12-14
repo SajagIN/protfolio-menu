@@ -13,8 +13,8 @@
     </div>
     
     <a-scene>
-        <a-entity id="camera-rig" position="0 1.6 0">
-            <a-camera id="camera" position="0 2.8 1" rotation="-15 0 0" look-controls="enabled: false" wasd-controls="enabled: false">
+        <a-entity id="camera-rig" position="0 2 0">
+            <a-camera id="camera" position="0 2.2 1" rotation="-30 0 0" look-controls="enabled: false" wasd-controls="enabled: false">
                 <a-cursor color="#ff1744"></a-cursor>
             </a-camera>
         </a-entity>
@@ -26,23 +26,16 @@
         
         <a-sky src="./model/background.jpg" rotation="0 0 0"></a-sky>
         
-        <a-entity id="character" gltf-model="url(./model/scene.gltf)" position="0 0 0" scale="0.01 0.01 0.01"></a-entity>
-        
-        <a-cylinder position="0 -0.1 0" radius="3" height="0.2" color="#0f0f1e" 
-        metalness="0.8" roughness="0.2">
-    </a-cylinder>
-    
-    <a-torus position="0 0 0" radius="2.5" radius-tubular="0.05" color="#ff1744"
-    material="emissive: #ff1744; emissiveIntensity: 1" rotation="90 0 0"></a-torus>
+        <a-entity id="character" gltf-model="url(./model/scene.gltf)" position="0 0 0" scale="0.025 0.025 0.025" material="side: double; alphaTest: 0.5"></a-entity>
 </a-scene>
 <div id="ui-overlay">
     <div class="logo">PORTFOLIO</div>
     <div class="profile-name">Sajag Kamthan</div>
     <div class="top-nav">
-        <div class="nav-item active" data-menu="profile" data-camera="0 2.2 1" data-rotation="-30 0 0">PROFILE</div>
-        <div class="nav-item" data-menu="skills" data-camera="1.5 3 1" data-rotation="0 30 0">SKILLS</div>
-        <div class="nav-item" data-menu="projects" data-camera="1.5 1 1.5" data-rotation="0 -30 0">PROJECTS</div>
-        <div class="nav-item" data-menu="achievements" data-camera="1.2 2.2 0.5" data-rotation="0 -60 0">ACHIEVEMENTS</div>
+        <div class="nav-item active" data-menu="profile" data-camera="0 2 1" data-rotation="-30 0 0">PROFILE</div>
+        <div class="nav-item" data-menu="skills" data-camera="-1.237 0.816 1.277" data-rotation="5.000 -51.550 -10.840">SKILLS</div>
+        <div class="nav-item" data-menu="projects" data-camera="1.327 0.806 1.452" data-rotation="0 15 0">PROJECTS</div>
+        <div class="nav-item" data-menu="achievements" data-camera="-1.478 -0.144 2.666" data-rotation="3.110 -54.940 -4.720">ACHIEVEMENTS</div>
         <div class="nav-item" data-menu="contact" data-camera="0 1.2 4" data-rotation="0 0 0">CONTACT</div>
     </div>
     
